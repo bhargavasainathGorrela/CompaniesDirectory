@@ -76,9 +76,9 @@ const App = () => {
         industries={industries}
         locations={locations}
         selectedIndustry={selectedIndustry}
-        setSelectedIndustry={setSelectedIndustry} // ADD THIS
+        setSelectedIndustry={setSelectedIndustry} 
         selectedLocation={selectedLocation}
-        setSelectedLocation={setSelectedLocation} // ADD THIS
+        setSelectedLocation={setSelectedLocation} 
         sortBy={sortBy}
         handleSort={handleSort}
         clearFilters={clearFilters}
