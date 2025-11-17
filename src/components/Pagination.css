@@ -1,0 +1,19 @@
+.pagination-container {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.pagination-container button {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination-container button.active {
+  background: #0070f3;
+  color: white;
+}

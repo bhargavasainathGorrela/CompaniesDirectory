@@ -1,0 +1,49 @@
+.filters-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+
+.filters-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.search-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.search-wrapper input {
+  width: 100%;
+  padding: 15px 5px 15px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+}
+
+
+/* .search-icon {
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  transform: translateY(-50%);
+  color: gray;
+} */
+
+.filters-footer {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.filters-footer button {
+  color: #0070f3;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}

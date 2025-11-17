@@ -1,0 +1,17 @@
+.app-container {
+  padding: 30px;
+  background: #eef3ff;
+  min-height: 100vh;
+}
+
+.app-title {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.company-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}

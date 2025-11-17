@@ -1,0 +1,41 @@
+.company-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.company-card:hover {
+  box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+}
+
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.company-icon {
+  background: #e3ecff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.company-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.company-founded {
+  color: #777;
+}
+
+.company-details p {
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
